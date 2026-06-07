@@ -1,0 +1,82 @@
+[
+  {
+    "id": "prod_1",
+    "title": "Over-Sized Essential Hoodie",
+    "description": "A premium heavyweight cotton hoodie designed for comfort. Features dropped shoulders, a double-lined hood, and a ribbed kangaroo pocket.",
+    "price": 79.99,
+    "category": "Streetwear",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80",
+    "stock": 21,
+    "rating": 4.8
+  },
+  {
+    "id": "prod_2",
+    "title": "Classic Urban Leather Jacket",
+    "description": "Crafted from soft grain faux leather. Featuring asymmetric zip closure, metal snaps, and zippered cuffs for a bold streetwear style.",
+    "price": 149.99,
+    "category": "Outerwear",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&auto=format&fit=crop&q=80",
+    "stock": 12,
+    "rating": 4.9
+  },
+  {
+    "id": "prod_3",
+    "title": "Minimalist Graphic Tee",
+    "description": "Super soft 100% organic cotton tee with a clean boxy silhouette and a subtle modern chest graphic. Pre-shrunk for the perfect fit.",
+    "price": 34.99,
+    "category": "Streetwear",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&auto=format&fit=crop&q=80",
+    "stock": 48,
+    "rating": 4.6
+  },
+  {
+    "id": "prod_4",
+    "title": "Relaxed Fit Cargo Denim",
+    "description": "Relaxed fit denim trousers made from durable selvedge cotton. Equipped with large cargo side pockets and utility strap styling.",
+    "price": 89.99,
+    "category": "Streetwear",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&auto=format&fit=crop&q=80",
+    "stock": 18,
+    "rating": 4.5
+  },
+  {
+    "id": "prod_5",
+    "title": "Apex Tech Runner Sneakers",
+    "description": "High-performance lifestyle trainers. Breathable knit upper, shock-absorbing midsole, and futuristic accent detailing.",
+    "price": 120,
+    "category": "Activewear",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&auto=format&fit=crop&q=80",
+    "stock": 15,
+    "rating": 4.7
+  },
+  {
+    "id": "prod_6",
+    "title": "Neon Cyberpunk Windbreaker",
+    "description": "Ultralight water-resistant shell jacket featuring high-visibility neon accents, adjustable toggle hood, and storm flaps.",
+    "price": 95,
+    "category": "Outerwear",
+    "image": "https://images.unsplash.com/photo-1548883354-7622d03aca27?w=600&auto=format&fit=crop&q=80",
+    "stock": 8,
+    "rating": 4.8
+  },
+  {
+    "id": "prod_7",
+    "title": "Ribbed Merino Wool Beanie",
+    "description": "Keep warm with this premium soft Merino wool beanie. Naturally moisture-wicking and incredibly comfortable.",
+    "price": 24.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&auto=format&fit=crop&q=80",
+    "stock": 40,
+    "rating": 4.4
+  },
+  {
+    "id": "prod_8",
+    "title": "All-Weather Commuter Backpack",
+    "description": "Waterproof roll-top canvas backpack with a padded laptop compartment and magnetic buckle closures.",
+    "price": 110,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
+    "stock": 14,
+    "rating": 4.9
+  }
+]
